@@ -2,7 +2,7 @@
 
 ![Static Badge](https://img.shields.io/badge/python-3.12-blue)
 
-A Simple text-based escape room game built with Python.
+An immersive, text-based escape adventure where every decision matters. Trapped inside a mysterious locked room, you must investigate your surroundings, uncover hidden clues, and solve the mystery to find your way out. Explore carefully, make strategic choices, and see if you have what it takes to escape.
 
 ## Table of Contents
 
