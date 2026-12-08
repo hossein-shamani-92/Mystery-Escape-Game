@@ -12,6 +12,7 @@ A Simple text-based escape room game built with Python.
 * [Installation](#installation)
 * [Usage](#usage)
 * [Example Output](#example-output)
+* [ScreenShot](#screenshot)
 * [Roadmap](#roadmap)
 * [Contributing](#contributing)
 * [License](#license)
@@ -147,7 +148,8 @@ You use the key.
 The door opens!
 You escaped the room!
 ```
-
+## ScreenShot
+![screenshot1](screenshot/screenshot1.png)
 ## Roadmap
 
 * [x] Add the game introduction
