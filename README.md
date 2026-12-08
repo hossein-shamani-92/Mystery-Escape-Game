@@ -52,6 +52,7 @@ mystery_escape_game/
 │   Starter.py
 │   README.md
 │   .gitignore
+│   screenshot/screenshot1.png
 ```
 
 ### File Description
@@ -61,7 +62,7 @@ mystery_escape_game/
 | `Starter.py` | Main file used to run the game |
 | `README.md` | Contains the project documentation |
 | `.gitignore` | Hide files for git |
-
+| `screenshot/screenshot1.png` | screenshot of run |
 
 ## Requirements
 
