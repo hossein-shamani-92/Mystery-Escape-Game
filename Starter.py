@@ -10,7 +10,7 @@ def show_intro():
 
 def play_room():
     has_key = False
-
+    score = 0
     while True:
         print()
         print("What do you want to do?")
@@ -26,6 +26,8 @@ def play_room():
                 print("You use the key.")
                 print("The door opens!")
                 print("Congratulations! You escaped the room!")
+                score += 1
+                print("your score is: ", score)
                 return
             else:
                 print()
@@ -47,6 +49,8 @@ def play_room():
         else:
             print()
             print("You chose the wrong answer too many times, you lost. Game over!")
+            score -= 1
+            print("your score is: ", score)
             return
 
 
