@@ -43,6 +43,9 @@ A Simple text-based escape room game built with Python.
   * Checks if the player has the key
   * Opens the door when the correct conditions are met
   * Ends the game after a successful escape
+  
+* Add score 
+  * adding score for the game 
 
 ## Project Structure
 
